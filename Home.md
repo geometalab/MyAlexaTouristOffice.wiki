@@ -1,8 +1,5 @@
 Digitaler Sprachassistent im Tourismus Information Open Space und/oder im Gästezimmer
 
-Wichtige Webseiten:
-
-Zurück zu ActivitiesPraktikantenProgramm
 Projektverwaltung: Trello
 AWS: Konsole
 Es soll ein Prototyp entwickelt werden mit „Amazon Echo“-Hardware zur Beantwortung von Fragen z.B. nach Veranstaltungen bei Regenwetter etc… Unten eine Zusammenstellung von Fragen.
@@ -38,3 +35,5 @@ Skiausflug nach Elm, Atzmännig, Hoch-Ybrig oder Flumserberg, Langlauf in Einsie
 Welche Events gibt es diesen Monat in Rapperswil?
 
 März: Beginn Freitagsmarkt (ab 16. März), Teamchor Jona Konzert „Train“ (24./25. März), Eröffnung PopUp Restaurant in der Tourist Info (ab 29. März)
+
+Der Skill soll auch wiederholen können, was zuletzt gesagt wurde. Er soll ausserdem Details zu Points of Interest liefern können.
