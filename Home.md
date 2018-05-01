@@ -5,15 +5,15 @@ AWS: Konsole
 Es soll ein Prototyp entwickelt werden mit „Amazon Echo“-Hardware zur Beantwortung von Fragen z.B. nach Veranstaltungen bei Regenwetter etc… Unten eine Zusammenstellung von Fragen.
 
 Design-Entscheide:
-
-Deutsch
-Google Sheets
-Standort Fischmarktplatz
-Programmiersprache: Python
-Fragen definitiv ^
-Was sind die wichtigsten Sehenswürdigkeiten der Stadt?
+* Deutsch
+* Google Sheets
+* Standort Fischmarktplatz
+* Programmiersprache: Python
+* Fragen definitiv ^
+* Was sind die wichtigsten Sehenswürdigkeiten der Stadt?
 
 Schloss und Stadtpfarrkirche, Hirschpark, Rosengärten, Altstadt mit ihren sehenswerten Gassen und dem Curtihaus, Holzbrücke, Knie’s Kinderzoo, Stadtmuseum, Kunst(zeug)haus
+
 Daneben gibt es viele Ausflugmöglichkeiten wie beispielsweise eine Schifffahrt auf dem See oder einen Besuch der Insel Ufnau oder Lützelau
 
 Wo kann ich Mittag essen gehen? (Kleine Auswahl an verschiedenen Restaurants)
