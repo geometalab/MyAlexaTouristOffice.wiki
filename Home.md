@@ -9,7 +9,7 @@ Design-Entscheide:
 * Google Sheets
 * Standort Fischmarktplatz
 * Programmiersprache: Python
-* Fragen definitiv ^
+* Fragen definitiv
 * Was sind die wichtigsten Sehenswürdigkeiten der Stadt?
 
 Schloss und Stadtpfarrkirche, Hirschpark, Rosengärten, Altstadt mit ihren sehenswerten Gassen und dem Curtihaus, Holzbrücke, Knie’s Kinderzoo, Stadtmuseum, Kunst(zeug)haus
