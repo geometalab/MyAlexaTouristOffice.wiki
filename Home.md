@@ -6,11 +6,12 @@ Es soll ein Prototyp entwickelt werden mit „Amazon Echo“-Hardware zur Beantw
 
 Design-Entscheide:
 * Deutsch
-* Google Sheets
-* Standort Fischmarktplatz
+* Standort Fischmarktplatz, Rapperswil
 * Programmiersprache: Python
-* Fragen definitiv
-* Was sind die wichtigsten Sehenswürdigkeiten der Stadt?
+* Fragen
+
+
+Was sind die wichtigsten Sehenswürdigkeiten der Stadt?
 
 Schloss und Stadtpfarrkirche, Hirschpark, Rosengärten, Altstadt mit ihren sehenswerten Gassen und dem Curtihaus, Holzbrücke, Knie’s Kinderzoo, Stadtmuseum, Kunst(zeug)haus
 
