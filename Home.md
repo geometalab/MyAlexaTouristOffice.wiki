@@ -1,4 +1,5 @@
 Digitaler Sprachassistent im Tourismus Information Open Space und/oder im Gästezimmer
+Ein Skill für und getestet mit dem [Amazon Echo Dot](https://www.amazon.de/Amazon-Generation-Intelligenter-Lautsprecher-Schwarz/dp/B01DFKBG54)
 
 Projektverwaltung: Trello
 AWS: Konsole
